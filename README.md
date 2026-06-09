@@ -67,7 +67,7 @@ npm start
 
 curl -X POST localhost:4000/token -H "Authorization: Bearer $API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"deployment_id":"customer-acme-prod","expires_at":"2027-06-01"}'
+  -d '{"deployment_id":"bookzaa001","expires_at":"2026-07-01"}'
 
 curl -X GET localhost:4000/public-key -H "Authorization: Bearer $API_KEY" \
   -H "Content-Type: application/json"
